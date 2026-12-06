@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كل سنة وأنت طيب يا أحمد 🎂💖 | من مريم</title>
+  <!-- استيراد Tailwind CSS للتنسيق المتجاوب -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- استيراد خطي Amiri (للعناوين الرومانسية) و Cairo (للنصوص والواجهات) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* لوحة الألوان الحالمة: بينك في لبني */
+    :root {
+      --pink-soft: #ffd6e7;
+      --pink-blush: #fce7f3;
+      --sky-soft: #e0f2fe;
+      --sky-baby: #bae6fd;
+      --glass-white: rgba(255, 255, 255, 0.85);
+      --rose-accent: #ec4899;
+      --rose-deep: #db2777;
+      --sky-accent: #0284c7;
+      --sky-bright: #38bdf8;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--pink-soft) 0%, var(--pink-blush) 35%, var(--sky-soft) 72%, var(--sky-baby) 100%);
+      color: var(--text-main);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .font-romantic {
+      font-family: 'Amiri', serif;
+    }
+
+    /* كانفاس القصاصات والقلوب المتطايرة عند الاحتفال */
+    #celebrationCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    /* طبقة القلوب والنجوم البينك واللبني في الخلفية */
+    .ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -50px;
+      animation: floatDreamyHeart linear infinite;
+      user-select: none;
+      filter: drop-shadow(0 4px 10px rgba(236, 72, 153, 0.25));
+    }
+
+    @keyframes floatDreamyHeart {
+      0% {
+        transform: translateY(0) translateX(0) rotate(-6deg) scale(0.8);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.85;
+      }
+      50% {
+        transform: translateY(-55vh) translateX(24px) rotate(8deg) scale(1.05);
+      }
+      85% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-112vh) translateX(-18px) rotate(-10deg) scale(1.15);
+        opacity: 0;
+      }
+    }
+
+    .sparkle-dot {
+      position: absolute;
+      border-radius: 50%;
+      animation: softTwinkle ease-in-out infinite;
+    }
+
+    @keyframes softTwinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.75); }
+      50% { opacity: 0.95; transform: scale(1.35); }
+    }
+
+    /* البطاقات الزجاجية البيضاء الناعمة */
+    .dreamy-glass {
+      background: var(--glass-white);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1.5px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 20px 50px rgba(14, 116, 144, 0.12), 0 8px 24px rgba(236, 72, 153, 0.1);
+    }
+
+    .pink-blue-gradient-text {
+      background: linear-gradient(135deg, var(--rose-deep) 0%, #9333ea 50%, var(--sky-accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .dreamy-btn {
+      background: linear-gradient(135deg, var(--rose-accent) 0%, #d946ef 50%, var(--sky-bright) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      color: #ffffff;
+      font-weight: 800;
+      box-shadow: 0 12px 26px rgba(236, 72, 153, 0.28);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .dreamy-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(2, 132, 199, 0.32);
+    }
+
+    .dreamy-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* أنيميشن الدخول الناعم */
+    .fade-in-dreamy {
+      animation: fadeInDreamy 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeInDreamy {
+      from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* شعلة الشمعة */
+    .cake-flame {
+      width: 16px;
+      height: 26px;
+      background: radial-gradient(circle at 50% 72%, #ffffff 0%, #fef08a 45%, #fb7185 85%, transparent 100%);
+      border-radius: 50% 50% 35% 35%;
+      box-shadow: 0 0 14px #fde047, 0 0 26px #f472b6;
+      animation: gentleFlame 0.95s infinite alternate ease-in-out;
+      transition: all 0.35s ease;
+    }
+
+    .cake-flame.extinguished {
+      opacity: 0;
+      transform: scale(0.1) translateY(-12px);
+      box-shadow: none;
+      animation: none;
+    }
+
+    @keyframes gentleFlame {
+      0% { transform: scale(1) rotate(-3deg); }
+      50% { transform: scale(1.08) rotate(2deg); }
+      100% { transform: scale(0.95) rotate(-1deg); }
+    }
+
+    .wish-smoke {
+      opacity: 0;
+      font-size: 16px;
+      transition: all 0.7s ease;
+    }
+
+    .wish-smoke.visible {
+      opacity: 0.95;
+      transform: translateY(-16px);
+    }
+
+    /* درج الرسالة الرئيسية القابل للتوسيع */
+    .big-letter-drawer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.55s ease, margin-top 0.45s ease;
+    }
+
+    .big-letter-drawer.open {
+      max-height: 1200px;
+      opacity: 1;
+      margin-top: 1.5rem;
+    }
+
+    /* بطاقات الأظرف الـ 6 (بينك ولبني بالتبادل) */
+    .mini-envelope-pink {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.94), rgba(252, 231, 243, 0.92));
+      border: 1.5px solid rgba(244, 114, 182, 0.38);
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mini-envelope-pink:hover {
+      transform: translateY(-6px);
+      border-color: #ec4899;
+      box-shadow: 0 18px 34px rgba(236, 72, 153, 0.2);
+    }
+
+    .mini-envelope-blue {
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.94), rgba(224, 242, 254, 0.92));
+      border: 1.5px solid rgba(56, 189, 248, 0.42);
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mini-envelope-blue:hover {
+      transform: translateY(-6px);
+      border-color: #0284c7;
+      box-shadow: 0 18px 34px rgba(2, 132, 199, 0.2);
+    }
+
+    /* اهتزاز عند إدخال باسورد خاطئ */
+    .shake-card {
+      animation: shakeCard 0.42s ease-in-out;
+    }
+
+    @keyframes shakeCard {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-8px); }
+      50% { transform: translateX(8px); }
+      75% { transform: translateX(-5px); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-pink-300 selection:text-slate-900">
+
+  <!-- طبقة القلوب والنجوم البينك واللبني في الخلفية -->
+  <div id="ambientLayer" class="ambient-layer" aria-hidden="true"></div>
+
+  <!-- كانفاس الاحتفال بالقلوب والقصاصات -->
+  <canvas id="celebrationCanvas"></canvas>
+
+  <!-- الحاوية الرئيسية -->
+  <div class="relative z-10 max-w-3xl mx-auto px-4 py-6 sm:py-10">
+
+    <!-- ==================== 1. شاشة القفل ==================== -->
+    <section id="lockScreen" class="min-h-[85vh] flex items-center justify-center">
+      <div id="lockCard" class="dreamy-glass rounded-3xl p-7 sm:p-10 w-full max-w-md text-center fade-in-dreamy">
+        <!-- شارة الهدية -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-pink-100 to-sky-100 border border-pink-200 text-pink-700 text-xs sm:text-sm font-bold mb-5">
+          <span>💌 مفاجأة عيد ميلاد خاصة لـ أحمد</span>
+        </div>
+
+        <!-- أيقونة الظرف -->
+        <div class="w-20 h-20 mx-auto mb-5 rounded-full bg-gradient-to-br from-pink-200 via-white to-sky-200 border-2 border-white flex items-center justify-center shadow-md">
+          <span class="text-4xl">🎁</span>
+        </div>
+
+        <h1 class="font-romantic text-3xl sm:text-4xl font-bold leading-snug mb-2 text-slate-800">
+          هدية مقفولة ليك يا <span class="pink-blue-gradient-text">أحمد</span>
+        </h1>
+        <p class="text-slate-600 text-sm sm:text-base mb-5 font-semibold">
+          من <span class="text-pink-600 font-bold">مريم</span>.. بكل الحب 🩵🩷
+        </p>
+
+        <div class="text-xs sm:text-sm text-sky-800 bg-sky-50/90 rounded-2xl py-2.5 px-4 mb-6 border border-sky-200 font-semibold">
+          ✨ اكتب الباسورد السري (4 أرقام)
+        </div>
+
+        <!-- حقل إدخال الباسورد -->
+        <div class="space-y-4">
+          <input
+            type="password"
+            inputmode="numeric"
+            maxlength="4"
+            id="passwordInput"
+            placeholder="• • • •"
+            autocomplete="off"
+            class="w-full py-3.5 px-4 rounded-2xl bg-white/95 border-2 border-pink-200 focus:border-sky-400 focus:outline-none text-center text-2xl font-black tracking-[0.5em] text-slate-800 placeholder:text-pink-300 transition-all shadow-inner"
+          />
+          <button
+            type="button"
+            id="unlockBtn"
+            class="dreamy-btn w-full py-3.5 px-6 rounded-2xl text-base sm:text-lg cursor-pointer"
+          >
+            افتح هديتك يا أحمد 💖
+          </button>
+        </div>
+
+        <!-- رسالة الخطأ -->
+        <p id="errorMsg" class="mt-4 text-sm font-bold text-rose-600 min-h-[22px]"></p>
+      </div>
+    </section>
+
+    <!-- ==================== 2. صفحة الهدية بعد الفتح ==================== -->
+    <main id="giftStage" class="hidden space-y-8 pb-14">
+
+      <!-- رأس الصفحة -->
+      <header class="text-center space-y-3 pt-2">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 border border-sky-200 text-sky-700 text-xs sm:text-sm font-bold shadow-sm">
+          <span>🩵</span>
+          <span>يوم مميز لأغلى إنسان</span>
+          <span>🩷</span>
+        </div>
+
+        <h1 class="font-romantic text-3xl sm:text-5xl font-bold leading-tight text-slate-800">
+          كل سنة وأنت طيب يا <span class="pink-blue-gradient-text">أحمد 🎂💖</span>
+        </h1>
+
+        <p class="text-slate-600 text-base sm:text-lg font-bold">
+          من <span class="text-pink-600">مريم</span>.. بكل الحب ✨
+        </p>
+      </header>
+
+      <!-- قسم كعكة عيد الميلاد البينك واللبني والشمعة التفاعلية -->
+      <section class="dreamy-glass rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden">
+        <div class="absolute -top-16 -left-16 w-44 h-44 bg-pink-300/30 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-16 -right-16 w-44 h-44 bg-sky-300/30 rounded-full blur-2xl pointer-events-none"></div>
+
+        <h2 class="font-romantic text-2xl sm:text-3xl font-bold text-slate-800 mb-2">
+          تمنى أمنية حلوة في يوم ميلادك ✨
+        </h2>
+        <p id="candleHint" class="text-slate-600 text-sm sm:text-base mb-6 font-medium">
+          اضغط على الشمعة أو على الزر بالأسفل لإطفائها والاحتفال بعيد ميلادك
+        </p>
+
+        <!-- مجسم كعكة عيد الميلاد بألوان البينك واللبني -->
+        <div class="max-w-xs mx-auto pt-4 pb-2 select-none">
+          <!-- الشمعة التفاعلية في المنتصف -->
+          <div class="flex justify-center mb-1">
+            <button
+              type="button"
+              id="candleBtn"
+              class="flex flex-col items-center cursor-pointer focus:outline-none group"
+              aria-label="شمعة عيد الميلاد"
+            >
+              <span id="wishSmoke" class="wish-smoke">💨✨</span>
+              <span id="candleFlame" class="cake-flame mb-1"></span>
+              <span class="w-4 h-12 rounded-t-lg bg-gradient-to-b from-pink-200 via-white to-sky-300 border border-pink-300 shadow-sm"></span>
+            </button>
+          </div>
+
+          <!-- الطبقة العلوية للكعكة (بينك ناعم) -->
+          <div class="w-44 sm:w-52 h-11 mx-auto bg-gradient-to-r from-pink-200 via-pink-100 to-pink-200 rounded-t-2xl border-b-4 border-pink-400 relative shadow-sm flex items-center justify-around px-4">
+            <span class="text-pink-600 text-xs">🩷</span>
+            <span class="text-sky-600 text-xs">🩵</span>
+            <span class="text-pink-600 text-xs">🩷</span>
+          </div>
+
+          <!-- الطبقة السفلية للكعكة (لبني سماوي هادئ) -->
+          <div class="w-56 sm:w-64 h-14 mx-auto bg-gradient-to-r from-sky-200 via-sky-100 to-sky-200 rounded-t-xl rounded-b-2xl border-2 border-sky-300 shadow-md flex items-center justify-center gap-2">
+            <span class="font-romantic text-slate-800 font-bold text-lg sm:text-xl">أحمد &amp; مريم 🩵🩷</span>
+          </div>
+
+          <!-- طبق الكعكة -->
+          <div class="w-64 sm:w-72 h-3 mx-auto bg-gradient-to-r from-pink-400 via-white to-sky-400 rounded-full shadow-md mt-0.5"></div>
+        </div>
+
+        <!-- أزرار التحكم بالشمعة -->
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <button
+            type="button"
+            id="blowCandleBtn"
+            class="dreamy-btn px-6 py-2.5 rounded-xl text-sm sm:text-base cursor-pointer"
+          >
+            اطفي الشمعة وتمنى أمنية 🌬️✨
+          </button>
+          <button
+            type="button"
+            id="relightCandleBtn"
+            class="px-5 py-2.5 rounded-xl text-sm sm:text-base font-bold bg-white/90 hover:bg-sky-50 text-sky-700 border border-sky-200 transition cursor-pointer shadow-sm"
+          >
+            إشعال الشمعة مجدداً 🔥
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== 3. الظرف الكبير ورسالة الحب الرئيسية ==================== -->
+      <section class="dreamy-glass rounded-3xl p-6 sm:p-8 border-2 border-pink-200/80">
+        <button
+          type="button"
+          id="mainLetterTrigger"
+          class="w-full text-right flex items-center justify-between gap-4 p-4 sm:p-5 rounded-2xl bg-gradient-to-l from-pink-100/90 via-white to-sky-100/90 border border-pink-200 hover:border-sky-300 transition-all cursor-pointer group shadow-sm"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-500 to-sky-500 text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+              <span id="envelopeEmoji" class="text-2xl">💌</span>
+            </div>
+            <div>
+              <span class="text-xs font-bold text-sky-700 block mb-0.5">رسالة خاصة ليك</span>
+              <h3 id="letterTriggerTitle" class="font-romantic text-xl sm:text-2xl font-bold text-slate-800">
+                اضغط هنا لفتح رسالتك من مريم 💌
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-500">كلام من القلب بمناسبة عيد ميلادك</p>
+            </div>
+          </div>
+          <span id="letterArrow" class="text-pink-600 text-2xl font-black transition-transform duration-300">⌄</span>
+        </button>
+
+        <!-- نص رسالة الحب الطويلة -->
+        <article id="bigLetterDrawer" class="big-letter-drawer">
+          <div class="p-6 sm:p-8 rounded-2xl bg-white/95 border border-sky-200 space-y-4 leading-loose text-slate-700 text-base sm:text-lg shadow-inner">
+            <div class="flex items-center justify-between border-b border-pink-100 pb-3">
+              <h4 class="font-romantic text-2xl font-bold text-pink-600">كل سنة وأنت طيب يا أحمد ❤️</h4>
+              <span class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-700 font-bold">2026 🎂</span>
+            </div>
+
+            <p>
+              كل سنة وأنت طيب يا <strong class="text-pink-600">أحمد</strong>، وكل سنة وأنت أجمل نعمة ربنا رزقني بيها في الدنيا. النهارده مش مجرد يوم عيد ميلادك، النهارده يوم بحتفل فيه بوجود الإنسان اللي غيّر حياتي للأحلى، وبقى أماني وسندي وفرحة قلبي.
+            </p>
+            <p>
+              من يوم ما دخلت حياتي وأنا حاسة إن الدنيا أهدى وأجمل بوجودك جنبي. شكراً على حنيتك، على اهتمامك بأدق تفاصيلي، وعلى إنك دايماً بتعرف إزاي تطمني وتخليني أبتسم من قلبي مهما كان اليوم صعب.
+            </p>
+            <p>
+              بدعي ربنا في يوم ميلادك إنه يحقق لك كل أحلامك وطموحاتك، ويكتب لك الخير والرزق والنجاح في كل خطوة، ويجمعنا دايماً على خير ومودة، ونحتفل بكل أعياد ميلادنا الجاية وإحنا سوا مبسوطين.
+            </p>
+            <p class="font-romantic text-xl text-sky-800 font-bold">
+              وجودك في حياتي هو أحلى هدية ليا.. كل عام وأنت بخير وسعادة وأغلى ما أملك.
+            </p>
+
+            <div class="pt-4 border-t border-pink-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <span class="text-sm text-slate-500">أجمل الأمنيات في عامك الجديد</span>
+              <span class="font-romantic text-2xl font-bold pink-blue-gradient-text">بكل الحب، مريم 🤍</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== 4. 6 أظرف صغيرة ورسائل ليك ==================== -->
+      <section class="space-y-5">
+        <div class="text-center">
+          <h2 class="font-romantic text-2xl sm:text-4xl font-bold text-slate-800">
+            أظرف صغيرة ورسائل ليك <span class="pink-blue-gradient-text">💌</span>
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1 font-medium">
+            اضغط على أي ظرف صغير عشان تقرأ رسالة مخصوص ليك
+          </p>
+        </div>
+
+        <!-- شبكة الأظرف الـ 6 -->
+        <div id="miniEnvelopesGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          <!-- يتم توليد الأظرف الـ 6 عبر الجافاسكربت -->
+        </div>
+      </section>
+
+      <!-- تذييل الصفحة -->
+      <footer class="text-center pt-6 border-t border-white/60 text-slate-600 text-sm font-semibold">
+        صُنع بكل حب بمناسبة عيد ميلاد <span class="text-pink-600 font-bold">أحمد</span> — بكل الحب، <span class="text-sky-700 font-bold">مريم 🤍</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ==================== نافذة عرض الرسالة الصغيرة (Modal) ==================== -->
+  <div
+    id="loveModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/45 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="dreamy-glass rounded-3xl p-7 sm:p-8 max-w-md w-full text-center border-2 border-white fade-in-dreamy">
+      <div id="modalTag" class="inline-block px-3.5 py-1 rounded-full bg-gradient-to-r from-pink-100 to-sky-100 text-sky-800 text-xs font-bold mb-3">
+        رسالة #1 من مريم
+      </div>
+      <div id="modalIcon" class="text-5xl mb-3">🩷</div>
+      <h3 id="modalHeading" class="font-romantic text-2xl sm:text-3xl font-bold text-pink-600 mb-3">
+        عنوان الرسالة
+      </h3>
+      <p id="modalText" class="text-slate-700 text-base sm:text-lg leading-relaxed mb-6 font-medium">
+        نص الرسالة هنا
+      </p>
+      <button
+        type="button"
+        id="closeLoveModal"
+        class="dreamy-btn w-full py-3 rounded-2xl text-base cursor-pointer"
+      >
+        إغلاق الظرف 🩵🩷
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // ==================== إعدادات كلمة المرور والبيانات ====================
+    const PASSCODE = "2026";
+
+    // 6 رسائل صغيرة من مريم إلى أحمد (بدون أي استخدام لكلمة خطيبتك)
+    const miniMessages = [
+      {
+        id: 1,
+        theme: "pink",
+        icon: "✨",
+        title: "أول مرة شوفتك",
+        subtitle: "افتح الظرف",
+        heading: "بداية أجمل قصة في حياتي",
+        text: "من أول لحظة شوفتك فيها وقلبي حس براحة غريبة، كأني لقيت الشخص اللي كنت بدور عليه طول عمري. وجودك حوّل أيامي لحكاية حلوة."
+      },
+      {
+        id: 2,
+        theme: "blue",
+        icon: "🩵",
+        title: "وجودك أماني",
+        subtitle: "افتح الظرف",
+        heading: "سندي وضهري في الدنيا",
+        text: "أجمل إحساس في الدنيا هو إني عارفة إن مهما حصل، أنت جنبي وفي ضهري. ربنا يخليك ليا سند وأمان طول العمر يا أحمد."
+      },
+      {
+        id: 3,
+        theme: "pink",
+        icon: "🌸",
+        title: "أيامنا الجاية",
+        subtitle: "افتح الظرف",
+        heading: "أحلامنا اللي هتتحقق سوا",
+        text: "مستنية كل الأيام الحلوة اللي جاية في حياتنا، ونحتفل بكل أعياد ميلادنا الجاية وإحنا سوا في أجمل حال ومبسوطين."
+      },
+      {
+        id: 4,
+        theme: "blue",
+        icon: "😊",
+        title: "ضحكتك",
+        subtitle: "افتح الظرف",
+        heading: "أحلى حاجة بتفرح قلبي",
+        text: "ضحكتك وصوتك لما تكون مبسوط بيهونوا عليا أي تعب في الدنيا. يا رب أشوفك دايماً بتضحك ومبسوط ومرتاح البال."
+      },
+      {
+        id: 5,
+        theme: "pink",
+        icon: "🤲",
+        title: "دعوة من قلبي",
+        subtitle: "افتح الظرف",
+        heading: "أمنيتي ليك في عيد ميلادك",
+        text: "بدعي ربنا في كل وقت يبارك في عمرك وصحتك ورزقك، ويبعد عنك كل شر، ويجمعنا دايماً في الخير والمودة والفرح."
+      },
+      {
+        id: 6,
+        theme: "blue",
+        icon: "💌",
+        title: "وعد ليك",
+        subtitle: "افتح الظرف",
+        heading: "معاك في الحلوة والمرة",
+        text: "أوعدك إني هفضل دايماً جنبك، أشاركك فرحك وأهون عليك تعبك، وأتمنى لك السعادة النهارده وبكرة ولآخر العمر. كل سنة وأنت طيب — مريم."
+      }
+    ];
+
+    // ==================== 1. توليد القلوب والنجوم البينك واللبني في الخلفية ====================
+    const ambientLayer = document.getElementById("ambientLayer");
+    const heartSymbols = ["🩷", "🩵", "💖", "💙", "✨", "🌸"];
+
+    for (let i = 0; i < 36; i++) {
+      const heart = document.createElement("span");
+      heart.className = "floating-heart";
+      heart.textContent = heartSymbols[i % heartSymbols.length];
+      heart.style.left = `${(i * 2.9) % 100}%`;
+      heart.style.fontSize = `${14 + (i % 4) * 5}px`;
+      heart.style.animationDuration = `${8 + (i % 7) * 1.5}s`;
+      heart.style.animationDelay = `${-(i % 9) * 1.3}s`;
+      ambientLayer.appendChild(heart);
+    }
+
+    for (let i = 0; i < 30; i++) {
+      const sparkle = document.createElement("span");
+      sparkle.className = "sparkle-dot";
+      const sz = (i % 3) + 3;
+      sparkle.style.width = `${sz}px`;
+      sparkle.style.height = `${sz}px`;
+      sparkle.style.background = i % 2 === 0 ? "#f472b6" : "#38bdf8";
+      sparkle.style.boxShadow = i % 2 === 0 ? "0 0 10px #f472b6" : "0 0 10px #38bdf8";
+      sparkle.style.top = `${(i * 8.3) % 100}%`;
+      sparkle.style.left = `${(i * 13.7) % 100}%`;
+      sparkle.style.animationDuration = `${2.2 + (i % 4) * 0.8}s`;
+      sparkle.style.animationDelay = `${(i % 5) * 0.4}s`;
+      ambientLayer.appendChild(sparkle);
+    }
+
+    // ==================== 2. كانفاس القصاصات والقلوب البينك واللبني ====================
+    const canvas = document.getElementById("celebrationCanvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    const dreamyColors = [
+      "#ec4899", // بينك زاهي
+      "#f472b6", // بينك باستيل
+      "#fbcfe8", // بينك فاتح
+      "#0284c7", // لبني عميق
+      "#38bdf8", // لبني سماوي
+      "#bae6fd"  // لبني فاتح
+    ];
+
+    class DreamyParticle {
+      constructor(x, y, burst = false) {
+        this.x = x;
+        this.y = y;
+        this.color = dreamyColors[Math.floor(Math.random() * dreamyColors.length)];
+        this.size = Math.random() * 8 + 5;
+        this.isHeart = Math.random() > 0.4;
+        if (burst) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 7.5 + 2.5;
+          this.vx = Math.cos(angle) * speed;
+          this.vy = Math.sin(angle) * speed - 2.5;
+        } else {
+          this.vx = (Math.random() - 0.5) * 2;
+          this.vy = Math.random() * 2.2 + 1.3;
+        }
+        this.rotation = Math.random() * 360;
+        this.rotationSpeed = (Math.random() - 0.5) * 6;
+        this.alpha = 1;
+        this.decay = burst ? 0.012 : 0.004;
+      }
+
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.vy += 0.04;
+        this.rotation += this.rotationSpeed;
+        this.alpha -= this.decay;
+      }
+
+      drawHeartShape(size) {
+        ctx.beginPath();
+        const topCurveHeight = size * 0.3;
+        ctx.moveTo(0, topCurveHeight);
+        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+        ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.3, 0, size);
+        ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.3, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      draw() {
+        ctx.save();
+        ctx.globalAlpha = Math.max(this.alpha, 0);
+        ctx.translate(this.x, this.y);
+        ctx.rotate((this.rotation * Math.PI) / 180);
+        ctx.fillStyle = this.color;
+
+        if (this.isHeart) {
+          this.drawHeartShape(this.size);
+        } else {
+          ctx.beginPath();
+          ctx.arc(0, 0, this.size * 0.45, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+    }
+
+    function launchDreamyBurst(count = 75, cx = canvas.width / 2, cy = canvas.height * 0.35) {
+      for (let i = 0; i < count; i++) {
+        particles.push(new DreamyParticle(cx, cy, true));
+      }
+    }
+
+    function showerDreamyConfetti(count = 40) {
+      for (let i = 0; i < count; i++) {
+        const x = Math.random() * canvas.width;
+        const y = -20 - Math.random() * 140;
+        particles.push(new DreamyParticle(x, y, false));
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles = particles.filter((p) => p.alpha > 0 && p.y < canvas.height + 50);
+      particles.forEach((p) => {
+        p.update();
+        p.draw();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+
+    window.onload = function () {
+      animateParticles();
+    };
+
+    // ==================== 3. منطق شاشة القفل (2026) ====================
+    const passwordInput = document.getElementById("passwordInput");
+    const unlockBtn = document.getElementById("unlockBtn");
+    const errorMsg = document.getElementById("errorMsg");
+    const lockScreen = document.getElementById("lockScreen");
+    const lockCard = document.getElementById("lockCard");
+    const giftStage = document.getElementById("giftStage");
+
+    function checkPassword() {
+      const val = passwordInput.value.trim();
+      if (val === PASSCODE) {
+        errorMsg.textContent = "";
+        lockScreen.classList.add("hidden");
+        giftStage.classList.remove("hidden");
+        giftStage.classList.add("fade-in-dreamy");
+
+        // احتفال قلوب بينك ولبني عند الفتح
+        launchDreamyBurst(85, window.innerWidth / 2, window.innerHeight * 0.32);
+        showerDreamyConfetti(45);
+      } else {
+        errorMsg.textContent = "الباسورد غير صحيح يا أحمد، جرّب 2026 🩵🩷";
+        passwordInput.value = "";
+        lockCard.classList.remove("shake-card");
+        void lockCard.offsetWidth;
+        lockCard.classList.add("shake-card");
+        passwordInput.focus();
+      }
+    }
+
+    unlockBtn.addEventListener("click", checkPassword);
+    passwordInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") checkPassword();
+    });
+
+    // ==================== 4. منطق شمعة عيد الميلاد التفاعلية ====================
+    const candleBtn = document.getElementById("candleBtn");
+    const candleFlame = document.getElementById("candleFlame");
+    const wishSmoke = document.getElementById("wishSmoke");
+    const candleHint = document.getElementById("candleHint");
+    const blowCandleBtn = document.getElementById("blowCandleBtn");
+    const relightCandleBtn = document.getElementById("relightCandleBtn");
+
+    function extinguishCandle() {
+      if (!candleFlame.classList.contains("extinguished")) {
+        candleFlame.classList.add("extinguished");
+        wishSmoke.classList.add("visible");
+        candleHint.textContent = "🎂✨ يا رب كل أمانيك تتحقق.. كل سنة وأنت طيب يا أحمد ✨🎂";
+
+        const rect = candleBtn.getBoundingClientRect();
+        launchDreamyBurst(95, rect.left + rect.width / 2, rect.top);
+        showerDreamyConfetti(50);
+      }
+    }
+
+    function relightCandle() {
+      candleFlame.classList.remove("extinguished");
+      wishSmoke.classList.remove("visible");
+      candleHint.textContent = "اضغط على الشمعة أو على الزر بالأسفل لإطفائها والاحتفال بعيد ميلادك";
+    }
+
+    candleBtn.addEventListener("click", extinguishCandle);
+    blowCandleBtn.addEventListener("click", extinguishCandle);
+    relightCandleBtn.addEventListener("click", relightCandle);
+
+    // ==================== 5. منطق فتح الرسالة الرئيسية ====================
+    const mainLetterTrigger = document.getElementById("mainLetterTrigger");
+    const bigLetterDrawer = document.getElementById("bigLetterDrawer");
+    const letterTriggerTitle = document.getElementById("letterTriggerTitle");
+    const envelopeEmoji = document.getElementById("envelopeEmoji");
+    const letterArrow = document.getElementById("letterArrow");
+
+    mainLetterTrigger.addEventListener("click", () => {
+      const isOpen = bigLetterDrawer.classList.toggle("open");
+      envelopeEmoji.textContent = isOpen ? "💖" : "💌";
+      letterTriggerTitle.textContent = isOpen
+        ? "رسالتك من مريم مفتوحة (اضغط لإغلاقها)"
+        : "اضغط هنا لفتح رسالتك من مريم 💌";
+      letterArrow.style.transform = isOpen ? "rotate(180deg)" : "rotate(0deg)";
+
+      if (isOpen) {
+        launchDreamyBurst(70, window.innerWidth / 2, window.innerHeight * 0.42);
+      }
+    });
+
+    // ==================== 6. بناء الأظرف الـ 6 والنافذة المنبثقة ====================
+    const miniEnvelopesGrid = document.getElementById("miniEnvelopesGrid");
+    const loveModal = document.getElementById("loveModal");
+    const modalTag = document.getElementById("modalTag");
+    const modalIcon = document.getElementById("modalIcon");
+    const modalHeading = document.getElementById("modalHeading");
+    const modalText = document.getElementById("modalText");
+    const closeLoveModal = document.getElementById("closeLoveModal");
+
+    miniMessages.forEach((item) => {
+      const isPink = item.theme === "pink";
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = `${isPink ? "mini-envelope-pink" : "mini-envelope-blue"} rounded-2xl p-5 text-center flex flex-col items-center justify-center cursor-pointer group shadow-sm`;
+
+      card.innerHTML = `
+        <div class="w-14 h-14 rounded-2xl ${isPink ? "bg-pink-100 border-pink-200" : "bg-sky-100 border-sky-200"} border flex items-center justify-center text-3xl mb-3 group-hover:scale-110 transition-transform">
+          ${item.icon}
+        </div>
+        <span class="font-romantic text-xl font-bold text-slate-800 mb-1">${item.title}</span>
+        <span class="text-xs font-bold ${isPink ? "text-pink-700 bg-pink-100/80 border-pink-200" : "text-sky-700 bg-sky-100/80 border-sky-200"} px-3 py-1 rounded-full border">
+          ${item.subtitle} 💌
+        </span>
+      `;
+
+      card.addEventListener("click", () => {
+        modalTag.textContent = `رسالة #${item.id} من مريم`;
+        modalIcon.textContent = item.icon;
+        modalHeading.textContent = item.heading;
+        modalText.textContent = item.text;
+
+        loveModal.classList.remove("hidden");
+        loveModal.classList.add("flex");
+        launchDreamyBurst(55, window.innerWidth / 2, window.innerHeight * 0.4);
+      });
+
+      miniEnvelopesGrid.appendChild(card);
+    });
+
+    function closeModal() {
+      loveModal.classList.add("hidden");
+      loveModal.classList.remove("flex");
+    }
+
+    closeLoveModal.addEventListener("click", closeModal);
+    loveModal.addEventListener("click", (e) => {
+      if (e.target === loveModal) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
